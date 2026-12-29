@@ -1,0 +1,15 @@
+# Arquivos de teste e configuração gerados
+matrix.ndjson
+compose-spec.json
+docker-compose.yml
+docker-compose.yaml
+compose.yml
+compose.yaml
+iniciar-compose.cmd
+.env
+.env.*
+__pycache__/
+node_modules/
+
+# Build temporário
+.build-*/
